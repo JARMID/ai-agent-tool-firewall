@@ -1,0 +1,6 @@
+node_modules/
+typescript/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env

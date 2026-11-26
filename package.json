@@ -1,0 +1,13 @@
+{
+  "name": "ai-agent-tool-firewall",
+  "version": "1.0.0",
+  "description": "Dual-runtime (Python + TypeScript) zero-trust policy firewall for AI agent and MCP tool calls.",
+  "type": "module",
+  "scripts": {
+    "build": "npx --yes -p typescript@5.7.3 tsc -p typescript/tsconfig.json",
+    "test:ts": "npm run build && node --test typescript/test/toolFirewall.test.mjs",
+    "test:py": "python -m unittest discover -s python -p \"test_*.py\" -v",
+    "test": "npm run test:ts && npm run test:py"
+  },
+  "license": "MIT"
+}
