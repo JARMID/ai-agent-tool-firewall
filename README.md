@@ -1,5 +1,7 @@
 # AI Agent Tool Firewall (Python + TypeScript)
 
+![AI Agent Tool Firewall Demo](docs/demo_firewall.gif)
+
 A zero-dependency, dual-runtime policy engine that sits between an autonomous AI agent (or MCP client) and its local or networked tool runtime. Every tool call is validated deterministically in code before touching the filesystem, shell, or outbound network.
 
 Built by **Khalef Abdelmadjid** (`@JARMID`).
